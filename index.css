@@ -1,22 +1,20 @@
  
 /* start css.sty */
-.rm-lmr-12x-x-103{font-size:123%;}
-.rm-lmr-17x-x-120{font-size:204%;}
-.rm-lmr-12x-x-123{font-size:147%;}
-.ec-lmtt-12x-x-123{font-size:147%; font-family: monospace,monospace;}
-.ec-lmtt-12x-x-123{ font-family: monospace,monospace;}
-.ec-lmtt-12x-x-123{ font-family: monospace,monospace;}
-.lmmi-12x-x-123{font-size:147%;}
-.rm-lmr-10x-x-104{font-size:104%;}
-.rm-lmbx-10x-x-104{font-size:104%; font-weight: bold;}
-.ec-lmtt-12x-x-103{font-size:123%; font-family: monospace,monospace;}
-.ec-lmtt-12x-x-103{ font-family: monospace,monospace;}
-.ec-lmtt-12x-x-103{ font-family: monospace,monospace;}
-.rm-lmri-12x-x-103{font-size:123%; font-style:italic;}
+.rm-lmr-17{font-size:170%;}
+.rm-lmr-12{font-size:120%;}
+.ec-lmtt-12{font-size:120%; font-family: monospace,monospace;}
+.ec-lmtt-12{ font-family: monospace,monospace;}
+.ec-lmtt-12{ font-family: monospace,monospace;}
+.lmmi-12{font-size:120%;}
+.rm-lmr-9{font-size:90%;}
+.rm-lmbx-9{font-size:90%; font-weight: bold;}
+.ec-lmtt-10{ font-family: monospace,monospace;}
+.ec-lmtt-10{ font-family: monospace,monospace;}
+.ec-lmtt-10{ font-family: monospace,monospace;}
+.rm-lmri-10{ font-style:italic;}
 .rm-lmr-5x-x-79{font-size:39%;}
-.cmsy-10x-x-120{font-size:120%;}
 .rm-lmr-6x-x-99{font-size:59%;}
-.rm-lmbx-12x-x-103{font-size:123%; font-weight: bold;}
+.rm-lmbx-10{ font-weight: bold;}
 .rm-lmr-7x-x-101{font-size:70%;}
 .rm-lmr-7x-x-94{font-size:65%;}
 .rm-lmr-12x-x-110{font-size:132%;}
@@ -35,7 +33,7 @@
 .ec-lmtt-8x-x-89{ font-family: monospace,monospace;}
 .ec-lmtt-8x-x-89{ font-family: monospace,monospace;}
 .rm-lmr-5x-x-101{font-size:50%;}
-.rm-lmtt-10x-x-104{font-size:104%; font-family: monospace,monospace;}
+.rm-lmtt-9{font-size:90%; font-family: monospace,monospace;}
 .rm-lmr-6x-x-95{font-size:57%;}
 .rm-lmr-7x-x-94{font-size:65%;}
 p{margin-top:0;margin-bottom:0}
