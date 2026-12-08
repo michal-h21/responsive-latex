@@ -30,6 +30,7 @@ All: $(doc_pdf) $(doc_html)
 
 $(doc_pdf): $(pdf_sources)
 	lualatex "\def\version{${VERSION}}\def\gitdate{${DATE}}\input{$<}"
+	biber $(basename $<)
 	lualatex "\def\version{${VERSION}}\def\gitdate{${DATE}}\input{$<}"
 
 $(doc_html): $(html_sources)
